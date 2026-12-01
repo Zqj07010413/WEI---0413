@@ -1,0 +1,68 @@
+[
+  {
+    "id": "atlife",
+    "name": "ATLife 2027 官方網站",
+    "url": "https://www.chanchao.com.tw/ATLife/",
+    "region": "國內",
+    "country": "台灣",
+    "city": "台北",
+    "category": "輔具",
+    "venue": "台北南港展覽館一館 1 樓",
+    "auto_publish": false
+  },
+  {
+    "id": "medical-taiwan",
+    "name": "Medical Taiwan 官方網站",
+    "url": "https://www.medicaltaiwan.com.tw/zh-tw/menu/089055A5365EB33CD0636733C6861689/info.html",
+    "region": "國內",
+    "country": "台灣",
+    "city": "台北",
+    "category": "智慧醫療",
+    "venue": "台北南港展覽館一館",
+    "auto_publish": false
+  },
+  {
+    "id": "whx-dubai",
+    "name": "World Health Expo Dubai 官方網站",
+    "url": "https://www.worldhealthexpo.com/events/healthcare/dubai/",
+    "region": "國外",
+    "country": "阿拉伯聯合大公國",
+    "city": "杜拜",
+    "category": "智慧醫療",
+    "venue": "Dubai Exhibition Centre, Expo City & Dubai World Trade Centre",
+    "auto_publish": false
+  },
+  {
+    "id": "rehacare",
+    "name": "REHACARE 官方網站",
+    "url": "https://www.rehacare.com/",
+    "region": "國外",
+    "country": "德國",
+    "city": "杜塞道夫",
+    "category": "輔具",
+    "venue": "Messe Düsseldorf",
+    "auto_publish": false
+  },
+  {
+    "id": "medica",
+    "name": "MEDICA 官方網站",
+    "url": "https://www.medica-tradefair.com/",
+    "region": "國外",
+    "country": "德國",
+    "city": "杜塞道夫",
+    "category": "智慧醫療",
+    "venue": "Messe Düsseldorf",
+    "auto_publish": false
+  },
+  {
+    "id": "compamed",
+    "name": "COMPAMED 官方網站",
+    "url": "https://www.compamed-tradefair.com/",
+    "region": "國外",
+    "country": "德國",
+    "city": "杜塞道夫",
+    "category": "智慧醫療",
+    "venue": "Messe Düsseldorf",
+    "auto_publish": false
+  }
+]

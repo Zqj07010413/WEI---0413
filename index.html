@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#12394c">
+<meta name="description" content="國內外輔具、長照、遠距醫療與智慧醫療展覽資訊平台">
+<title>全球醫療展覽情報站｜輔具・長照・智慧醫療</title>
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<header class="hero">
+ <nav><a class="brand" href="./">CARE<span>EXPO</span><small>醫療與長照展覽情報站</small></a><div id="sync-status" class="sync">資料載入中…</div></nav>
+ <div class="hero-inner"><p class="eyebrow">GLOBAL HEALTHCARE EXHIBITION DIRECTORY</p>
+ <h1>找到值得關注的<br><em>醫療與照護展覽</em></h1>
+ <p class="lead">國內外展覽資訊整合，聚焦輔具、長照、遠距醫療與智慧醫療。</p>
+ <label class="search"><span>⌕</span><input id="keyword" placeholder="搜尋展覽名稱、國家、城市或關鍵字" aria-label="搜尋展覽"></label>
+ </div>
+</header>
+<main>
+ <section class="stats"><div><strong id="stat-total">—</strong><span>收錄展覽</span></div><div><strong id="stat-upcoming">—</strong><span>即將舉辦</span></div><div><strong id="stat-domestic">—</strong><span>國內展覽</span></div><p id="sync-detail">資訊依官方公告更新</p></section>
+ <section class="filters">
+  <div class="filter-title"><div><p class="eyebrow">DISCOVER EXHIBITIONS</p><h2>探索展覽</h2></div><button id="reset" class="reset">重設篩選 ↺</button></div>
+  <div class="filter-grid">
+   <label>地區<select id="region"><option value="">全部地區</option><option>國內</option><option>國外</option></select></label>
+   <label>主題分類<select id="category"><option value="">全部主題</option><option>輔具</option><option>長照</option><option>遠距醫療</option><option>智慧醫療</option><option>綜合醫療</option></select></label>
+   <label>展覽狀態<select id="status"><option value="">全部狀態</option><option value="upcoming">即將舉辦</option><option value="ongoing">展覽中</option><option value="ended">已結束</option></select></label>
+   <label>開始日期<input type="date" id="from-date"></label><label>結束日期<input type="date" id="to-date"></label>
+  </div>
+ </section>
+ <section class="results"><div class="results-head"><div><p class="eyebrow">EXHIBITION CALENDAR</p><h2>展覽公告</h2></div><span id="result-count"></span></div><div id="cards" class="cards"><div class="empty">正在載入…</div></div></section>
+ <section class="categories"><p class="eyebrow">FOCUS AREAS</p><h2>五大關注領域</h2><div class="category-list"><span>輔具 Assistive Technology</span><span>長照 Long-Term Care</span><span>遠距醫療 Telemedicine</span><span>智慧醫療 Smart Healthcare</span><span>綜合醫療 Healthcare</span></div></section>
+ <section class="notice"><strong>資訊使用提醒</strong><p>展覽日期、地點、入場資格及報名方式可能變動。本站提供展覽資訊索引，請以主辦單位官方公告為準。資料更新時間及來源可於展覽詳細資訊中查核。</p></section>
+</main>
+<footer><div>CARE EXPO｜全球醫療與長照展覽情報站</div><small>僅收錄展覽資訊・資料來源以主辦單位官方公告為優先</small><small>© <span id="year"></span> CARE EXPO</small></footer>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>

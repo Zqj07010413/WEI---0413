@@ -1,0 +1,13 @@
+-- 官方展覽公告核對過的初始資料。可重複執行（以來源 ID 去重）。
+insert into public.exhibitions (source_id,source_item_id,title,country,city,region,category,start_date,end_date,venue,description,official_url,source_url,verification_status,publication_status) values
+('seed-atlife-2027','atlife-2027','ATLife 2027 臺灣輔具暨長期照護大展','台灣','台北','國內','輔具','2027-05-13','2027-05-16','台北南港展覽館一館 1 樓','聚焦輔具、長期照護與照護科技。展期與地點請以主辦單位公告為準。','https://www.chanchao.com.tw/ATLife/','https://www.chanchao.com.tw/ATLife/','official_verified','published'),
+('seed-medical-taiwan-2027','medical-taiwan-2027','2027 台灣國際醫療暨健康照護展 Medical Taiwan','台灣','台北','國內','智慧醫療','2027-07-08','2027-07-10','台北南港展覽館一館','涵蓋創新醫材、智慧醫療、全齡照護、智慧長照及輔具等領域。','https://www.medicaltaiwan.com.tw/zh-tw/','https://www.medicaltaiwan.com.tw/zh-tw/menu/089055A5365EB33CD0636733C6861689/info.html','official_verified','published'),
+('seed-whx-dubai-2027','whx-dubai-2027','World Health Expo Dubai 2027（原 Arab Health）','阿拉伯聯合大公國','杜拜','國外','智慧醫療','2027-01-25','2027-01-28','Dubai Exhibition Centre, Expo City & Dubai World Trade Centre','國際醫療產業展覽，涵蓋醫療科技、醫療器材、數位健康及醫療產業交流。','https://www.worldhealthexpo.com/events/healthcare/dubai/','https://www.worldhealthexpo.com/events/healthcare/dubai/overview/general-event-faqs/','official_verified','published'),
+('seed-rehacare-2027','rehacare-2027','REHACARE International 2027','德國','杜塞道夫','國外','輔具','2027-09-15','2027-09-18','Messe Düsseldorf, Düsseldorf','復健、照護與輔助科技國際展覽。','https://www.rehacare.com/','https://www.rehacare.com/cgi-bin/md_rehacare/lib/pub/object/downloadfile.cgi/2026_REHACARE_C_DE.pdf?lang=2&oid=50802&ticket=g_u_e_s_t','official_verified','published'),
+('seed-medica-2027','medica-2027','MEDICA 2027','德國','杜塞道夫','國外','智慧醫療','2027-11-15','2027-11-18','Messe Düsseldorf, Düsseldorf','國際醫療產業展覽，聚焦醫療技術、醫療器材與醫療創新。','https://www.medica-tradefair.com/','https://www.medicalliance.global/','official_verified','published'),
+('seed-compamed-2027','compamed-2027','COMPAMED 2027','德國','杜塞道夫','國外','智慧醫療','2027-11-15','2027-11-18','Messe Düsseldorf, Düsseldorf','醫療技術零組件、高科技解決方案與供應鏈專業展覽。','https://www.compamed-tradefair.com/','https://www.medicalliance.global/','official_verified','published')
+on conflict (source_id,source_item_id) do update set
+ title=excluded.title,country=excluded.country,city=excluded.city,region=excluded.region,category=excluded.category,
+ start_date=excluded.start_date,end_date=excluded.end_date,venue=excluded.venue,description=excluded.description,
+ official_url=excluded.official_url,source_url=excluded.source_url,
+ verification_status='official_verified',publication_status='published',updated_at=now();
